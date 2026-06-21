@@ -1,0 +1,1 @@
+artifacts/ubuntu/messages/msg.txt artifacts/ubuntu/signatures/ecdsa.sig

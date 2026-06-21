@@ -1,0 +1,1 @@
+artifacts\messages\msg.txt artifacts\signatures\ecdsa.sig

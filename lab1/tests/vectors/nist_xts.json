@@ -1,0 +1,12 @@
+{
+  "algorithm": "AES-256-XTS",
+  "test_cases": [
+    {
+      "id": "XTS-SP800-38E-XTSVS-STYLE-1",
+      "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+      "iv": "000102030405060708090a0b0c0d0e0f",
+      "plaintext": "00112233445566778899aabbccddeeffffeeddccbbaa99887766554433221100",
+      "ciphertext": "ed1dd83b38682874b7ab782c607695cc5ace4fa16360b64eecf85038ad48c52b"
+    }
+  ]
+}

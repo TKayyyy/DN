@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+set -euo pipefail
+echo "~~ Lab 3 Benchmark Ubuntu ~~"
+build_dir="${BUILD_DIR:-build-linux}"
+rsatool="./${build_dir}/rsatool"
+echo "[1/3] Building"
+cmake -S . -B "$build_dir" -DCMAKE_BUILD_TYPE=Release
+cmake --build "$build_dir"
+echo "[2/3] Running benchmark"
+mkdir -p artifacts/benchmarks/csv
+OUT="artifacts/benchmarks/csv/benchmark_results_linux.csv"
+"$rsatool" bench --op keygen --bits 3072 --runs 30 > "$OUT"
+"$rsatool" bench --op keygen --bits 4096 --runs 30 | tail -n +2 >> "$OUT"
+"$rsatool" bench --op encrypt --bits 3072 --runs 30 | tail -n +2 >> "$OUT"
+"$rsatool" bench --op decrypt --bits 3072 --runs 30 | tail -n +2 >> "$OUT"
+"$rsatool" bench --op encrypt --bits 4096 --runs 30 | tail -n +2 >> "$OUT"
+"$rsatool" bench --op decrypt --bits 4096 --runs 30 | tail -n +2 >> "$OUT"
+"$rsatool" bench --op hybrid --bits 3072 --size 1KiB --runs 30 | tail -n +2 >> "$OUT"
+"$rsatool" bench --op hybrid --bits 3072 --size 1MiB --runs 30 | tail -n +2 >> "$OUT"
+"$rsatool" bench --op hybrid --bits 3072 --size 100MiB --runs 30 | tail -n +2 >> "$OUT"
+"$rsatool" bench --op aes-gcm --size 1KiB --runs 30 | tail -n +2 >> "$OUT"
+"$rsatool" bench --op aes-gcm --size 1MiB --runs 30 | tail -n +2 >> "$OUT"
+"$rsatool" bench --op aes-gcm --size 100MiB --runs 30 | tail -n +2 >> "$OUT"
+"$rsatool" bench --op ctr-hmac --size 1KiB --runs 30 | tail -n +2 >> "$OUT"
+"$rsatool" bench --op ctr-hmac --size 1MiB --runs 30 | tail -n +2 >> "$OUT"
+"$rsatool" bench --op ctr-hmac --size 100MiB --runs 30 | tail -n +2 >> "$OUT"
+echo "[3/3] Done"
+echo "Saved: $OUT"

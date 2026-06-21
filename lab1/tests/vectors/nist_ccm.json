@@ -1,0 +1,23 @@
+{
+  "algorithm": "AES-128-CCM",
+  "test_cases": [
+    {
+      "id": "CCM-SP800-38C-1",
+      "key": "c0c1c2c3c4c5c6c7c8c9cacbcccdcecf",
+      "iv": "00000003020100a0a1a2a3a4a5",
+      "aad": "0001020304050607",
+      "plaintext": "08090a0b0c0d0e0f101112131415161718191a1b1c1d1e",
+      "ciphertext": "588c979a61c663d2f066d0c2c0f989806d5f6b61dac384",
+      "tag": "17e8d12cfdf926e0"
+    },
+    {
+      "id": "CCM-SP800-38C-2",
+      "key": "c0c1c2c3c4c5c6c7c8c9cacbcccdcecf",
+      "iv": "00000004030201a0a1a2a3a4a5",
+      "aad": "0001020304050607",
+      "plaintext": "08090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "ciphertext": "72c91a36e135f8cf291ca894085c87e3cc15c439c9e43a3b",
+      "tag": "a091d56e10400916"
+    }
+  ]
+}

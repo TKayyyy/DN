@@ -1,0 +1,11 @@
+﻿{
+    "subject":  "Alice",
+    "migration_path":  "Hybrid certificate transition",
+    "classical_signature":  "ECDSA-P256 from Lab 5",
+    "post_quantum_signature":  "ML-DSA-44 certificate from Lab 6",
+    "policy":  "Verifier accepts identity only when both ECDSA and ML-DSA checks are valid during migration",
+    "lab5_ecdsa_public_key":  "..\\lab5\\artifacts\\keys\\ecdsa_pub.pem",
+    "lab5_ecdsa_signature":  "..\\lab5\\artifacts\\signatures\\ecdsa.sig",
+    "lab6_pqc_certificate":  "artifacts\\certs\\alice_cert.json",
+    "lab6_ca_public_key":  "artifacts\\keys\\ca_pub.pem"
+}

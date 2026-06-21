@@ -1,0 +1,33 @@
+{
+  "algorithm": "AES-256-CBC",
+  "test_cases": [
+    {
+      "id": "CBC-1",
+      "key": "603deb1015ca71be2b73aef0857d77811f352c073b6108d72d9810a30914dff4",
+      "iv": "000102030405060708090a0b0c0d0e0f",
+      "plaintext": "6bc1bee22e409f96e93d7e117393172a",
+      "ciphertext": "f58c4c04d6e5f1ba779eabfb5f7bfbd6"
+    },
+    {
+      "id": "CBC-2",
+      "key": "603deb1015ca71be2b73aef0857d77811f352c073b6108d72d9810a30914dff4",
+      "iv": "f58c4c04d6e5f1ba779eabfb5f7bfbd6",
+      "plaintext": "ae2d8a571e03ac9c9eb76fac45af8e51",
+      "ciphertext": "9cfc4e967edb808d679f777bc6702c7d"
+    },
+    {
+      "id": "CBC-3",
+      "key": "603deb1015ca71be2b73aef0857d77811f352c073b6108d72d9810a30914dff4",
+      "iv": "9cfc4e967edb808d679f777bc6702c7d",
+      "plaintext": "30c81c46a35ce411e5fbc1191a0a52ef",
+      "ciphertext": "39f23369a9d9bacfa530e26304231461"
+    },
+    {
+      "id": "CBC-4",
+      "key": "603deb1015ca71be2b73aef0857d77811f352c073b6108d72d9810a30914dff4",
+      "iv": "39f23369a9d9bacfa530e26304231461",
+      "plaintext": "f69f2445df4f9b17ad2b417be66c3710",
+      "ciphertext": "b2eb05e2c39be9fcda6c19078c6a9d1b"
+    }
+  ]
+}

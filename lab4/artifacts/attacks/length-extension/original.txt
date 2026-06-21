@@ -1,0 +1,4 @@
+secret length: 11
+message: user=FUCLU&role=user
+append: &role=admin
+original mac: 30e33869031fe5fb82024d0c1f8b3160b587b001f70c2b043bba0a641f7f2250

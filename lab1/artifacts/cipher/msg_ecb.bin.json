@@ -1,0 +1,8 @@
+{
+  "alg": "AES-256-ecb",
+  "mode": "ecb",
+  "iv": "",
+  "aad": "",
+  "tag": "",
+  "encode": "raw"
+}

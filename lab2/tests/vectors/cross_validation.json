@@ -1,0 +1,6 @@
+{
+  "algorithm": "AES-128-CTR",
+  "key": "2b7e151628aed2a6abf7158809cf4f3c",
+  "iv": "f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+  "note": "Use scripts/cross_validate.sh to compare pure C++ output with OpenSSL."
+}

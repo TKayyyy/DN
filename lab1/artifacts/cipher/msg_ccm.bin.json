@@ -1,0 +1,8 @@
+{
+  "alg": "AES-256-ccm",
+  "mode": "ccm",
+  "iv": "369114c0f3eef9ebb008eafa",
+  "aad": "c3R1ZGVudC1pZD0yNDUyMTM4Mg==",
+  "tag": "972242e1d7f6ad6f9335bb226d42074e",
+  "encode": "raw"
+}

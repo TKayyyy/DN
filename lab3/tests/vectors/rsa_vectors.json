@@ -1,0 +1,3 @@
+{
+  "note": "RSA-OAEP uses randomized padding, so fixed ciphertext KATs are not stable. Use round-trip and negative tests."
+}
